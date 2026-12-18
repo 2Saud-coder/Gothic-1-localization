@@ -16,7 +16,7 @@ if [ "$replacement_E" = "utf8" ]; then
 FONT.StaticEncoding = 65001"
     if [ "$replacement_L" = "ar" ]; then
         overrides="$overrides
-FONT.Scale = 1.75"
+FONT.Scale = 1.85"
     fi
 fi
 
